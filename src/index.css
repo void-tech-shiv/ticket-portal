@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased font-sans;
+  }
+}
+
+/* Custom premium styles */
+.glass-panel {
+  @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-xl;
+}
+
+.ticket-status-open {
+  @apply bg-blue-100 text-blue-800 border-blue-200;
+}
+.ticket-status-progress {
+  @apply bg-amber-100 text-amber-800 border-amber-200;
+}
+.ticket-status-resolved {
+  @apply bg-emerald-100 text-emerald-800 border-emerald-200;
+}
+
+.priority-low {
+  @apply bg-slate-100 text-slate-800;
+}
+.priority-medium {
+  @apply bg-orange-100 text-orange-800;
+}
+.priority-high {
+  @apply bg-rose-100 text-rose-800;
+}
